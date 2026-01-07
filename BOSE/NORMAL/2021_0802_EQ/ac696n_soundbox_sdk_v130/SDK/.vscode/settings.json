@@ -1,0 +1,22 @@
+{
+    "files.associations": {
+        "virfat_flash.h": "c",
+        "fm_manage.h": "c",
+        "includes.h": "c",
+        "fm_emitter_manage.h": "c",
+        "user_cfg.h": "c",
+        "audio_output_dac.h": "c",
+        "app_main.h": "c",
+        "resample_api.h": "c",
+        "encode_write.h": "c",
+        "otg.h": "c",
+        "board_config.h": "c",
+        "adkey.h": "c",
+        "app_task.h": "c",
+        "tent600_key.h": "c",
+        "rdec_key.h": "c",
+        "tone_player.h": "c",
+        "app_power_manage.h": "c",
+        "audio_sbc_codec.h": "c"
+    }
+}
