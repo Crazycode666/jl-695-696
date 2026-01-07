@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_layout_file>
+	<FileVersion major="1" minor="0" />
+	<ActiveTarget name="Release" />
+	<File name="cpu\br25\audio_mic\mic_stream.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="795" topLine="36" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\app_common.c" open="0" top="0" tabpos="10" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4110" topLine="67" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_lighter\board_ac696x_lighter_cfg.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="27529" topLine="503" />
+		</Cursor>
+	</File>
+	<File name="apps\common\usb\device\task_pc.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="6147" topLine="203" />
+		</Cursor>
+	</File>
+	<File name="include_lib\media\voiceChanger_api.h" open="0" top="0" tabpos="32" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1396" topLine="39" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\bt\bt.c" open="1" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="31367" topLine="1182" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_btbox\board_ac696x_btbox_cfg.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="29849" topLine="590" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\power_manage\app_charge.c" open="1" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="7878" topLine="294" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\include\soundcard\soundcard.h" open="0" top="0" tabpos="16" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="317" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\user_api\app_special_play_api.c" open="0" top="0" tabpos="29" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1097" topLine="29" />
+		</Cursor>
+	</File>
+	<File name="apps\common\key\irkey.c" open="0" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2544" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_dec\audio_usb_mic.c" open="0" top="0" tabpos="18" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="8328" topLine="284" />
+		</Cursor>
+	</File>
+	<File name="include_lib\driver\cpu\br25\asm\pwm_led.h" open="1" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="13107" topLine="240" />
+		</Cursor>
+	</File>
+	<File name="apps\common\charge_box\chargeIc_manage.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2525" topLine="39" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\spi.c" open="0" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5681" topLine="188" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\include\soundcard\lamp.h" open="0" top="0" tabpos="17" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="859" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_common\app_audio.c" open="1" top="0" tabpos="18" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="28883" topLine="924" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_megaphone\board_ac696x_megaphone_cfg.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="31080" topLine="620" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_demo\key_table\irkey_table.c" open="1" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1294" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_dec\audio_dec.c" open="1" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="32891" topLine="1121" />
+		</Cursor>
+	</File>
+	<File name="include_lib\driver\cpu\br25\asm\spi.h" open="0" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="305" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac6082_demo\board_ac6082_demo_cfg.h" open="1" top="0" tabpos="25" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5242" topLine="76" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_config.h" open="1" top="0" tabpos="16" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="6922" topLine="131" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_effect\audio_voice_changer_demo.h" open="0" top="0" tabpos="22" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="437" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="include_lib\system\device\adkey.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="469" topLine="1" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_demo\board_ac696x_demo.c" open="1" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="30636" topLine="965" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_enc\audio_enc.h" open="0" top="0" tabpos="20" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1664" topLine="18" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_mic\mic_stream.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="471" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="include_lib\system\event.h" open="1" top="0" tabpos="23" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="8788" topLine="294" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_mic\mic_effect.c" open="0" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="48014" topLine="1447" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_effect\audio_eff_default_parm.c" open="0" top="0" tabpos="31" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5319" topLine="153" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\bt\bt_key_fun.c" open="1" top="0" tabpos="21" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="13276" topLine="419" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_btemitter\board_ac696x_btemitter_cfg.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="30114" topLine="580" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_config.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="169" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\clock_manager.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="896" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_enc\audio_adc_demo.c" open="0" top="0" tabpos="18" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2450" topLine="41" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_dec\audio_dec_file.h" open="1" top="0" tabpos="22" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="601" topLine="19" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_effect\effects_adj.c" open="0" top="0" tabpos="35" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="15087" topLine="421" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_tws\board_ac696x_tws.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="27430" topLine="535" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\include\ui\lcd_spi\lcd_drive.h" open="0" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="693" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\common\bt_common\bt_test_api.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="472" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_demo\key_table\adkey_table.c" open="1" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4280" topLine="108" />
+		</Cursor>
+	</File>
+	<File name="include_lib\media\audio_stream.h" open="0" top="0" tabpos="20" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3849" topLine="82" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_mic\loud_speaker.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="336" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_audio_effects\board_ac696x_audio_effects_cfg.h" open="0" top="0" tabpos="27" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="55890" topLine="1125" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\smartbox\smartbox_update\smartbox_update.c" open="0" top="0" tabpos="21" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1751" topLine="42" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\record\record.c" open="0" top="0" tabpos="16" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="9970" topLine="304" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\include\ui_manage.h" open="1" top="0" tabpos="12" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="629" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_enc\audio_enc.c" open="0" top="0" tabpos="19" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="16665" topLine="546" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_dec\audio_dec_file.c" open="1" top="0" tabpos="20" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="22556" topLine="613" />
+		</Cursor>
+	</File>
+	<File name="apps\common\usb\device\uac1.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="32622" topLine="862" />
+		</Cursor>
+	</File>
+	<File name="apps\common\config\ci_transport_uart.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="8443" topLine="292" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_tws_box\board_ac696x_tws_box.h" open="0" top="0" tabpos="28" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="50255" topLine="975" />
+		</Cursor>
+	</File>
+	<File name="apps\common\audio\encode\encode_write_file.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="610" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\ui_driver\lcd_spi\lcd_drive.c" open="0" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5689" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\soundcard\notice.c" open="0" top="0" tabpos="19" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2527" topLine="43" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_mic\effect_parm.c" open="0" top="0" tabpos="34" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="178" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\task_key.c" open="0" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1355" topLine="99" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac6082_iap\board_ac6082_iap_cfg.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="30649" topLine="583" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_effect\audio_eff_default_parm.h" open="0" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1591" topLine="44" />
+		</Cursor>
+	</File>
+	<File name="include_lib\media\media_develop\media\cpu\br25\asm\dac.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="13437" topLine="7" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\pwm_led.c" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="63191" topLine="1826" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_mic\effect_reg.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="687" topLine="8" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\common\user_cfg_new.c" open="0" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="17769" topLine="481" />
+		</Cursor>
+	</File>
+	<File name="include_lib\media\media_develop\media\application\audio_dig_vol.h" open="0" top="0" tabpos="37" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2646" topLine="30" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_demo\key_table\iokey_table.c" open="0" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="123" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_tws\key_table\adkey_table.c" open="0" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3053" topLine="15" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_mic\mic_effect.h" open="0" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4244" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\bt\bt_event_fun.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="24688" topLine="847" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_demo\board_ac696x_demo_cfg.h" open="1" top="1" tabpos="6" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5405" topLine="114" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\include\app_config.h" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1723" topLine="34" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\smartbox\tuya\tuya_demo.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="9472" topLine="257" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\power_off\power_off.c" open="1" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5816" topLine="161" />
+		</Cursor>
+	</File>
+	<File name="apps\common\key\adkey.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="35" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\ui\led\pwm_led_api.c" open="1" top="0" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="10895" topLine="364" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\irflt.c" open="0" top="0" tabpos="10" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="6450" topLine="87" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\soundcard\soundcard.c" open="0" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="15302" topLine="468" />
+		</Cursor>
+	</File>
+	<File name="apps\common\ui\lcd\lcd_ui_api.c" open="1" top="0" tabpos="24" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="11321" topLine="432" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_mic\effect_parm.h" open="0" top="0" tabpos="36" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="336" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\bt\bt_emitter.c" open="0" top="0" tabpos="16" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="35859" topLine="1220" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\app_main.c" open="1" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1144" topLine="26" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_smartbox\board_ac696x_smartbox.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="29384" topLine="579" />
+		</Cursor>
+	</File>
+	<File name="apps\common\usb\host\audio.c" open="0" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="30480" topLine="776" />
+		</Cursor>
+	</File>
+	<File name="include_lib\system\timer.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3271" topLine="101" />
+		</Cursor>
+	</File>
+	<File name="apps\common\dev_manager\dev_reg.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3112" topLine="76" />
+		</Cursor>
+	</File>
+	<File name="apps\common\update\update.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3823" topLine="115" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\smartbox\smartbox_setting\smartbox_misc_setting\smartbox_misc_reverbration_setting.c" open="0" top="0" tabpos="26" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3041" topLine="52" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_mic\loud_speaker.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="13778" topLine="455" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\idle\idle.c" open="1" top="0" tabpos="10" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="12000" topLine="449" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_enc\audio_enc_recoder.c" open="0" top="0" tabpos="25" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="12402" topLine="382" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_demo\audio_cvp_demo.c" open="0" top="0" tabpos="17" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3897" topLine="90" />
+		</Cursor>
+	</File>
+	<File name="apps\common\usb\device\uac_stream.c" open="0" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="9982" topLine="359" />
+		</Cursor>
+	</File>
+	<File name="include_lib\media\effects_adj.h" open="0" top="0" tabpos="33" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="7009" topLine="278" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_effect\audio_voice_changer_demo.c" open="0" top="0" tabpos="30" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="146" topLine="3" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\common\init.c" open="1" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1883" topLine="96" />
+		</Cursor>
+	</File>
+	<File name="include_lib\media\media_develop\media\application\audio_vocal_remove.h" open="0" top="0" tabpos="23" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1518" topLine="4" />
+		</Cursor>
+	</File>
+	<File name="include_lib\system\user_cfg.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="0" topLine="24" />
+		</Cursor>
+	</File>
+	<File name="cpu\br25\audio_effect\audio_autotune_demo.c" open="0" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="757" topLine="3" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\smartbox\file_transfer\file_delete.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4371" topLine="103" />
+		</Cursor>
+	</File>
+	<File name="include_lib\driver\cpu\br25\asm\adc_api.h" open="0" top="0" tabpos="12" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="182" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\task_manager\power_on\power_on.c" open="1" top="0" tabpos="17" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1500" topLine="30" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\board\br25\board_ac696x_lcd\board_ac696x_lcd_cfg.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="30393" topLine="577" />
+		</Cursor>
+	</File>
+	<File name="apps\soundbox\include\key_event_deal.h" open="1" top="0" tabpos="19" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="670" topLine="0" />
+		</Cursor>
+	</File>
+	<Target name="Release" top="apps\soundbox\board\br25\board_ac696x_demo\key_table\adkey_table.c">
+		<File name="apps\soundbox\ui\led\pwm_led_api.c" />
+		<File name="cpu\br25\pwm_led.c" />
+		<File name="apps\soundbox\board\br25\board_ac696x_demo\board_ac696x_demo.c" />
+		<File name="apps\soundbox\board\br25\board_ac696x_demo\key_table\irkey_table.c" />
+		<File name="apps\soundbox\board\br25\board_ac696x_demo\key_table\adkey_table.c" />
+		<File name="apps\soundbox\board\br25\board_ac696x_demo\board_ac696x_demo_cfg.h" />
+		<File name="apps\soundbox\app_main.c" />
+		<File name="apps\soundbox\task_manager\bt\bt.c" />
+		<File name="include_lib\driver\cpu\br25\asm\pwm_led.h" />
+		<File name="apps\soundbox\task_manager\idle\idle.c" />
+		<File name="apps\soundbox\power_manage\app_charge.c" />
+		<File name="apps\soundbox\include\ui_manage.h" />
+		<File name="apps\soundbox\task_manager\power_off\power_off.c" />
+		<File name="apps\soundbox\common\init.c" />
+		<File name="cpu\br25\audio_dec\audio_dec.c" />
+		<File name="cpu\br25\audio_config.h" />
+		<File name="apps\soundbox\task_manager\power_on\power_on.c" />
+		<File name="cpu\br25\audio_common\app_audio.c" />
+		<File name="apps\soundbox\include\key_event_deal.h" />
+		<File name="cpu\br25\audio_dec\audio_dec_file.c" />
+		<File name="apps\soundbox\task_manager\bt\bt_key_fun.c" />
+		<File name="cpu\br25\audio_dec\audio_dec_file.h" />
+	</Target>
+</CodeBlocks_layout_file>
